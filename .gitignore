@@ -1,0 +1,4 @@
+# Compiled binaries
+tcp_chat/server
+tcp_chat/client
+*.o
